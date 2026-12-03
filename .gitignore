@@ -2,3 +2,6 @@
 .claude/
 /photo_*.jpeg
 __pycache__/
+bot/config.json
+bot/state.json
+bot/incoming/
