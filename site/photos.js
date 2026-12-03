@@ -1,8 +1,8 @@
 window.PHOTOS = {
  "hero": {
   "src": "img/hero.jpg",
-  "w": 672,
-  "h": 935
+  "w": 734,
+  "h": 1280
  },
  "items": [
   {
