@@ -14,7 +14,7 @@ window.PHOTOS = {
   {
    "src": "img/body-01.jpg",
    "cat": "body",
-   "w": 854,
+   "w": 913,
    "h": 1280
   },
   {
@@ -32,7 +32,7 @@ window.PHOTOS = {
   {
    "src": "img/body-02.jpg",
    "cat": "body",
-   "w": 913,
+   "w": 854,
    "h": 1280
   },
   {
