@@ -8,7 +8,7 @@ window.PHOTOS = {
   {
    "src": "img/fashion-01.jpg",
    "cat": "fashion",
-   "w": 960,
+   "w": 1024,
    "h": 1280
   },
   {
@@ -26,7 +26,7 @@ window.PHOTOS = {
   {
    "src": "img/fashion-02.jpg",
    "cat": "fashion",
-   "w": 1024,
+   "w": 960,
    "h": 1280
   },
   {
