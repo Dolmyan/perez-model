@@ -14,8 +14,8 @@ window.PHOTOS = {
   {
    "src": "img/body-01.jpg",
    "cat": "body",
-   "w": 913,
-   "h": 1280
+   "w": 960,
+   "h": 1194
   },
   {
    "src": "img/image-01.jpg",
@@ -32,8 +32,8 @@ window.PHOTOS = {
   {
    "src": "img/body-02.jpg",
    "cat": "body",
-   "w": 854,
-   "h": 1280
+   "w": 960,
+   "h": 1186
   },
   {
    "src": "img/image-02.jpg",
@@ -50,8 +50,8 @@ window.PHOTOS = {
   {
    "src": "img/body-03.jpg",
    "cat": "body",
-   "w": 865,
-   "h": 1280
+   "w": 731,
+   "h": 800
   },
   {
    "src": "img/image-03.jpg",
@@ -68,8 +68,8 @@ window.PHOTOS = {
   {
    "src": "img/body-04.jpg",
    "cat": "body",
-   "w": 638,
-   "h": 1152
+   "w": 913,
+   "h": 1280
   },
   {
    "src": "img/image-04.jpg",
@@ -86,7 +86,7 @@ window.PHOTOS = {
   {
    "src": "img/body-05.jpg",
    "cat": "body",
-   "w": 712,
+   "w": 854,
    "h": 1280
   },
   {
@@ -104,7 +104,7 @@ window.PHOTOS = {
   {
    "src": "img/body-06.jpg",
    "cat": "body",
-   "w": 424,
+   "w": 865,
    "h": 1280
   },
   {
@@ -120,6 +120,12 @@ window.PHOTOS = {
    "h": 1271
   },
   {
+   "src": "img/body-07.jpg",
+   "cat": "body",
+   "w": 638,
+   "h": 1152
+  },
+  {
    "src": "img/image-07.jpg",
    "cat": "image",
    "w": 781,
@@ -132,6 +138,12 @@ window.PHOTOS = {
    "h": 1189
   },
   {
+   "src": "img/body-08.jpg",
+   "cat": "body",
+   "w": 712,
+   "h": 1280
+  },
+  {
    "src": "img/image-08.jpg",
    "cat": "image",
    "w": 630,
@@ -141,6 +153,12 @@ window.PHOTOS = {
    "src": "img/fashion-09.jpg",
    "cat": "fashion",
    "w": 960,
+   "h": 1280
+  },
+  {
+   "src": "img/body-09.jpg",
+   "cat": "body",
+   "w": 424,
    "h": 1280
   },
   {
