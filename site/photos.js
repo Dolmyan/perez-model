@@ -140,8 +140,8 @@ window.PHOTOS = {
   {
    "src": "img/fashion-09.jpg",
    "cat": "fashion",
-   "w": 856,
-   "h": 1280
+   "w": 528,
+   "h": 800
   },
   {
    "src": "img/image-09.jpg",
@@ -152,7 +152,7 @@ window.PHOTOS = {
   {
    "src": "img/fashion-10.jpg",
    "cat": "fashion",
-   "w": 528,
+   "w": 789,
    "h": 800
   },
   {
@@ -164,8 +164,8 @@ window.PHOTOS = {
   {
    "src": "img/fashion-11.jpg",
    "cat": "fashion",
-   "w": 789,
-   "h": 800
+   "w": 893,
+   "h": 1228
   },
   {
    "src": "img/image-11.jpg",
@@ -176,8 +176,8 @@ window.PHOTOS = {
   {
    "src": "img/fashion-12.jpg",
    "cat": "fashion",
-   "w": 893,
-   "h": 1228
+   "w": 725,
+   "h": 481
   },
   {
    "src": "img/image-12.jpg",
@@ -188,8 +188,8 @@ window.PHOTOS = {
   {
    "src": "img/fashion-13.jpg",
    "cat": "fashion",
-   "w": 725,
-   "h": 481
+   "w": 973,
+   "h": 1280
   },
   {
    "src": "img/image-13.jpg",
@@ -200,8 +200,8 @@ window.PHOTOS = {
   {
    "src": "img/fashion-14.jpg",
    "cat": "fashion",
-   "w": 973,
-   "h": 1280
+   "w": 518,
+   "h": 800
   },
   {
    "src": "img/image-14.jpg",
@@ -212,47 +212,41 @@ window.PHOTOS = {
   {
    "src": "img/fashion-15.jpg",
    "cat": "fashion",
-   "w": 518,
-   "h": 800
-  },
-  {
-   "src": "img/fashion-16.jpg",
-   "cat": "fashion",
    "w": 800,
    "h": 482
   },
   {
-   "src": "img/fashion-17.jpg",
+   "src": "img/fashion-16.jpg",
    "cat": "fashion",
    "w": 451,
    "h": 1065
   },
   {
-   "src": "img/fashion-18.jpg",
+   "src": "img/fashion-17.jpg",
    "cat": "fashion",
    "w": 956,
    "h": 1280
   },
   {
-   "src": "img/fashion-19.jpg",
+   "src": "img/fashion-18.jpg",
    "cat": "fashion",
    "w": 958,
    "h": 1280
   },
   {
-   "src": "img/fashion-20.jpg",
+   "src": "img/fashion-19.jpg",
    "cat": "fashion",
    "w": 933,
    "h": 1280
   },
   {
-   "src": "img/fashion-21.jpg",
+   "src": "img/fashion-20.jpg",
    "cat": "fashion",
    "w": 969,
    "h": 1280
   },
   {
-   "src": "img/fashion-22.jpg",
+   "src": "img/fashion-21.jpg",
    "cat": "fashion",
    "w": 963,
    "h": 1280
