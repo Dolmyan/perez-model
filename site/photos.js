@@ -212,35 +212,29 @@ window.PHOTOS = {
   {
    "src": "img/fashion-15.jpg",
    "cat": "fashion",
-   "w": 451,
-   "h": 1065
-  },
-  {
-   "src": "img/fashion-16.jpg",
-   "cat": "fashion",
    "w": 956,
    "h": 1280
   },
   {
-   "src": "img/fashion-17.jpg",
+   "src": "img/fashion-16.jpg",
    "cat": "fashion",
    "w": 958,
    "h": 1280
   },
   {
-   "src": "img/fashion-18.jpg",
+   "src": "img/fashion-17.jpg",
    "cat": "fashion",
    "w": 933,
    "h": 1280
   },
   {
-   "src": "img/fashion-19.jpg",
+   "src": "img/fashion-18.jpg",
    "cat": "fashion",
    "w": 969,
    "h": 1280
   },
   {
-   "src": "img/fashion-20.jpg",
+   "src": "img/fashion-19.jpg",
    "cat": "fashion",
    "w": 963,
    "h": 1280
