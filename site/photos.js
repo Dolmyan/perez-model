@@ -220,12 +220,6 @@ window.PHOTOS = {
    "cat": "fashion",
    "w": 933,
    "h": 1280
-  },
-  {
-   "src": "img/fashion-17.jpg",
-   "cat": "fashion",
-   "w": 969,
-   "h": 1280
   }
  ]
 };
