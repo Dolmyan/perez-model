@@ -8,7 +8,7 @@ window.PHOTOS = {
   {
    "src": "img/fashion-01.jpg",
    "cat": "fashion",
-   "w": 811,
+   "w": 591,
    "h": 1280
   },
   {
@@ -44,7 +44,7 @@ window.PHOTOS = {
   {
    "src": "img/fashion-03.jpg",
    "cat": "fashion",
-   "w": 591,
+   "w": 960,
    "h": 1280
   },
   {
@@ -62,7 +62,7 @@ window.PHOTOS = {
   {
    "src": "img/fashion-04.jpg",
    "cat": "fashion",
-   "w": 960,
+   "w": 1024,
    "h": 1280
   },
   {
@@ -80,7 +80,7 @@ window.PHOTOS = {
   {
    "src": "img/fashion-05.jpg",
    "cat": "fashion",
-   "w": 1024,
+   "w": 933,
    "h": 1280
   },
   {
@@ -98,7 +98,7 @@ window.PHOTOS = {
   {
    "src": "img/fashion-06.jpg",
    "cat": "fashion",
-   "w": 933,
+   "w": 872,
    "h": 1280
   },
   {
@@ -116,7 +116,7 @@ window.PHOTOS = {
   {
    "src": "img/fashion-07.jpg",
    "cat": "fashion",
-   "w": 872,
+   "w": 919,
    "h": 1280
   },
   {
@@ -128,8 +128,8 @@ window.PHOTOS = {
   {
    "src": "img/fashion-08.jpg",
    "cat": "fashion",
-   "w": 919,
-   "h": 1280
+   "w": 789,
+   "h": 800
   },
   {
    "src": "img/image-08.jpg",
@@ -140,8 +140,8 @@ window.PHOTOS = {
   {
    "src": "img/fashion-09.jpg",
    "cat": "fashion",
-   "w": 789,
-   "h": 800
+   "w": 893,
+   "h": 1228
   },
   {
    "src": "img/image-09.jpg",
@@ -152,8 +152,8 @@ window.PHOTOS = {
   {
    "src": "img/fashion-10.jpg",
    "cat": "fashion",
-   "w": 893,
-   "h": 1228
+   "w": 725,
+   "h": 481
   },
   {
    "src": "img/image-10.jpg",
@@ -164,8 +164,8 @@ window.PHOTOS = {
   {
    "src": "img/fashion-11.jpg",
    "cat": "fashion",
-   "w": 725,
-   "h": 481
+   "w": 973,
+   "h": 1280
   },
   {
    "src": "img/image-11.jpg",
@@ -176,8 +176,8 @@ window.PHOTOS = {
   {
    "src": "img/fashion-12.jpg",
    "cat": "fashion",
-   "w": 973,
-   "h": 1280
+   "w": 518,
+   "h": 800
   },
   {
    "src": "img/image-12.jpg",
@@ -188,20 +188,14 @@ window.PHOTOS = {
   {
    "src": "img/fashion-13.jpg",
    "cat": "fashion",
-   "w": 518,
-   "h": 800
+   "w": 800,
+   "h": 482
   },
   {
    "src": "img/image-13.jpg",
    "cat": "image",
    "w": 960,
    "h": 1280
-  },
-  {
-   "src": "img/fashion-14.jpg",
-   "cat": "fashion",
-   "w": 800,
-   "h": 482
   },
   {
    "src": "img/image-14.jpg",
